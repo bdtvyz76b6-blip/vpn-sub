@@ -1,0 +1,1682 @@
+{
+  "6312016802": {
+    "id": 6312016802,
+    "username": "ixxy67",
+    "first_name": "ixxxxx",
+    "created_at": "2026-09-25T07:58:14.682387+00:00",
+    "subs": {
+      "basic": 1812227841,
+      "mobile": 1829853296,
+      "supra": 9999999999
+    },
+    "trial_used": true,
+    "coins": 63034,
+    "game_cooldowns": {
+      "football": 1793456859.6981554,
+      "slots": 1793456875.9799416,
+      "dart": 1793457598.1574948,
+      "dice": 1793457619.2007396
+    },
+    "inventory": [
+      "sub_basic_30"
+    ],
+    "last_bonus": 1793464520.1179302,
+    "balance": 57,
+    "pass_until": null,
+    "last_pass_bonus": 1795049047.2935393,
+    "last_game": 0,
+    "discount": 15,
+    "ref_count": 1,
+    "theme": "neon_violet",
+    "streak": 5,
+    "last_streak_date": "2026-11-19",
+    "last_fortune": 1795298397.7359273,
+    "notes": "админ",
+    "streak_frozen": false,
+    "streak_frozen_at": null,
+    "last_reminder": {
+      "thanks": "2026-11-26T20:11:33.581349+00:00"
+    },
+    "last_balance_shown": 0,
+    "ref_paid": false,
+    "operations": [
+      {
+        "type": "admin",
+        "amount": -151,
+        "desc": "Списание администратора",
+        "at": "2026-11-21T21:46:39.199742+00:00",
+        "kind": "",
+        "note": ""
+      },
+      {
+        "type": "cashback",
+        "amount": 1,
+        "desc": "Кэшбэк",
+        "at": "2026-11-21T21:59:28.968382+00:00",
+        "kind": "",
+        "note": ""
+      },
+      {
+        "type": "admin",
+        "amount": 67000,
+        "desc": "Админ",
+        "at": "2026-11-24T19:11:54.271113+00:00",
+        "kind": "",
+        "note": ""
+      },
+      {
+        "amount": 1,
+        "kind": "cashback",
+        "note": "Кэшбэк",
+        "at": "2026-11-25T06:35:31.035978+00:00"
+      },
+      {
+        "amount": 50,
+        "kind": "bonus",
+        "note": "Бонус дня",
+        "at": "2026-11-25T06:38:09.691654+00:00"
+      },
+      {
+        "amount": 1,
+        "kind": "cashback",
+        "note": "Кэшбэк",
+        "at": "2026-11-25T07:00:30.093979+00:00"
+      },
+      {
+        "amount": -66000,
+        "kind": "admin",
+        "note": "Корректировка",
+        "at": "2026-11-25T09:01:48.898260+00:00"
+      },
+      {
+        "amount": -89,
+        "kind": "buy",
+        "note": "SUPRA 30 дн.",
+        "at": "2026-11-25T10:31:02.455261+00:00"
+      },
+      {
+        "amount": -560,
+        "kind": "buy",
+        "note": "MOBILE 365 дн.",
+        "at": "2026-11-26T20:34:55.564283+00:00"
+      },
+      {
+        "amount": -300,
+        "kind": "buy",
+        "note": "BASIC 180 дн.",
+        "at": "2026-11-26T20:37:19.938649+00:00"
+      },
+      {
+        "amount": -100,
+        "kind": "buy",
+        "note": "SUPRA 7 дн.",
+        "at": "2026-11-28T18:11:26.031161+00:00"
+      },
+      {
+        "amount": 180000,
+        "kind": "admin",
+        "note": "Корректировка",
+        "at": "2026-11-28T18:43:58.335005+00:00"
+      },
+      {
+        "amount": -1600,
+        "kind": "buy",
+        "note": "Подарок SUPRA 730 дн.",
+        "at": "2026-11-28T18:44:23.120338+00:00"
+      },
+      {
+        "amount": -800,
+        "kind": "buy",
+        "note": "SUPRA 365 дн.",
+        "at": "2026-11-29T09:52:29.844106+00:00"
+      },
+      {
+        "amount": 75,
+        "kind": "bonus",
+        "note": "Бонус дня",
+        "at": "2026-11-29T14:55:23.328668+00:00"
+      },
+      {
+        "amount": -800,
+        "kind": "buy",
+        "note": "SUPRA 365 дн.",
+        "at": "2026-12-02T16:18:23.803963+00:00"
+      },
+      {
+        "amount": -176000,
+        "kind": "admin",
+        "note": "Корректировка",
+        "at": "2026-12-02T18:12:03.837233+00:00"
+      },
+      {
+        "amount": -800,
+        "kind": "buy",
+        "note": "Подарок SUPRA 365 дн.",
+        "at": "2026-12-02T18:12:45.399616+00:00"
+      },
+      {
+        "amount": 50,
+        "kind": "bonus",
+        "note": "Бонус дня",
+        "at": "2026-12-02T18:14:03.639848+00:00"
+      },
+      {
+        "amount": -110,
+        "kind": "buy",
+        "note": "MOBILE 30 дн.",
+        "at": "2026-12-02T19:57:42.777673+00:00"
+      },
+      {
+        "ts": 1796246461,
+        "delta": 16,
+        "kind": "advent",
+        "title": "Адвент #1: +16 ₽ на баланс"
+      },
+      {
+        "ts": 1796246461,
+        "delta": 0,
+        "kind": "advent",
+        "title": "Адвент #2: Скидка 15% на покупку"
+      },
+      {
+        "ts": 1796246461,
+        "delta": 0,
+        "kind": "advent",
+        "title": "Адвент #3: +5 дн. BASIC"
+      },
+      {
+        "ts": 1796247265,
+        "delta": 22,
+        "kind": "advent",
+        "title": "Адвент (01 дек): +22 ₽ на баланс"
+      },
+      {
+        "ts": 1796247265,
+        "delta": 0,
+        "kind": "advent",
+        "title": "Адвент (02 дек): Скидка 10% на покупку"
+      },
+      {
+        "ts": 1796247265,
+        "delta": 0,
+        "kind": "advent",
+        "title": "Адвент (03 дек): +6 дн. BASIC"
+      }
+    ],
+    "bonus_last_date": "2026-12-02",
+    "notify_expiry": true,
+    "notify_promo": true,
+    "phone": "79803630808",
+    "purchases_count": 13,
+    "sub_token": "2MM16EomknujB8-k",
+    "notify": false,
+    "banned": false,
+    "themes": [],
+    "ref_by": null,
+    "advent_claimed": [],
+    "full_name": "ixxxxx",
+    "ref": {
+      "by": 0,
+      "invited": 0,
+      "paid": 0,
+      "earned_days": 0,
+      "first_used": false
+    },
+    "advent": {
+      "2026": [
+        1,
+        2,
+        3
+      ],
+      "2026-2027": [
+        "12-01",
+        "12-02",
+        "12-03"
+      ]
+    },
+    "last_bonus_day": "",
+    "last_advent_alert_day": ""
+  },
+  "6215130536": {
+    "id": 6215130536,
+    "created_at": "2026-09-25T09:12:05.588365+00:00",
+    "subs": {
+      "supra": {
+        "started_at": "2026-09-25T09:12:05.588431+00:00",
+        "expires_at": "2030-11-24T07:22:57.989569+00:00"
+      }
+    },
+    "trial_used": true,
+    "username": "gotovkagusysa77",
+    "first_name": "🔒",
+    "coins": 0,
+    "last_bonus": 0,
+    "last_game": 0,
+    "balance": 1197600,
+    "pass_until": null,
+    "last_pass_bonus": 0,
+    "inventory": [],
+    "theme": "violet",
+    "streak": 1,
+    "last_streak_date": "2026-11-15",
+    "last_fortune": 0,
+    "operations": [
+      {
+        "amount": 1200000,
+        "kind": "admin",
+        "note": "Корректировка",
+        "at": "2026-11-25T10:31:30.183288+00:00"
+      },
+      {
+        "amount": -800,
+        "kind": "buy",
+        "note": "SUPRA 365 дн.",
+        "at": "2026-11-25T10:33:04.156745+00:00"
+      },
+      {
+        "amount": -800,
+        "kind": "buy",
+        "note": "SUPRA 365 дн.",
+        "at": "2026-11-25T10:33:08.533157+00:00"
+      },
+      {
+        "amount": -800,
+        "kind": "buy",
+        "note": "SUPRA 365 дн.",
+        "at": "2026-11-25T10:33:27.721353+00:00"
+      }
+    ],
+    "sub_token": "03a2NSAQLUJ6HKJx",
+    "notify": true,
+    "purchases_count": 4,
+    "discount": 0,
+    "themes": [
+      "violet"
+    ],
+    "last_reminder": {
+      "thanks": "2026-11-26T20:11:33.581349+00:00"
+    },
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_paid": false,
+    "notes": "",
+    "bonus_last_date": "",
+    "advent_claimed": []
+  },
+  "1972672627": {
+    "id": 1972672627,
+    "username": "Sergey_Mixalych",
+    "first_name": "Sergey",
+    "created_at": "2026-09-25T09:36:39.711958+00:00",
+    "subs": {
+      "supra": {
+        "started_at": "2026-09-25T09:38:43.515766+00:00",
+        "expires_at": null
+      }
+    },
+    "trial_used": false,
+    "balance": 0,
+    "coins": 0,
+    "last_bonus": 0,
+    "last_game": 0,
+    "pass_until": null,
+    "last_pass_bonus": 0,
+    "inventory": [],
+    "operations": [],
+    "themes": [
+      "violet"
+    ],
+    "theme": "violet",
+    "sub_token": "oRIJF7MeOItb6aXW",
+    "notify": true,
+    "last_reminder": {
+      "thanks": "2026-11-26T20:11:33.581349+00:00"
+    },
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_paid": false,
+    "notes": "",
+    "discount": 0,
+    "bonus_last_date": "",
+    "purchases_count": 0,
+    "advent_claimed": []
+  },
+  "1537995028": {
+    "id": 1537995028,
+    "created_at": "2026-09-25T10:22:05.810811+00:00",
+    "subs": {
+      "supra": {
+        "started_at": "2026-09-25T10:22:05.811120+00:00",
+        "expires_at": "2027-03-05T18:17:28.382853+00:00"
+      }
+    },
+    "trial_used": true,
+    "username": "",
+    "first_name": "Елена",
+    "last_reminder": {
+      "supra_3": "2026-11-28T08:24:04.754001+00:00",
+      "d3:2026-11-28": true,
+      "exp:2026-11-28T08:24:04.754001+00:00:3d": true,
+      "exp:2026-11-28T08:24:04.754001+00:00:7d": true,
+      "exp:2026-11-28T08:24:04.754001+00:00:1d": true,
+      "exp:2026-11-28T08:24:04.754001+00:00:1h": true,
+      "exp:2026-11-28T08:24:04.754001+00:00:10m": true,
+      "expired:2026-11-28T08:24:04.754001+00:00": true,
+      "exp:2026-12-05T18:17:28.382853+00:00:7d": true,
+      "thanks": "2026-11-30T06:14:39.479119+00:00"
+    },
+    "operations": [],
+    "themes": [
+      "violet"
+    ],
+    "theme": "violet",
+    "discount": 10,
+    "purchases_count": 2,
+    "sub_token": "oBaTQm_AB28LGTdj",
+    "notify": true,
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_paid": false,
+    "notes": "",
+    "balance": 0,
+    "bonus_last_date": "",
+    "advent_claimed": []
+  },
+  "5735189396": {
+    "id": 5735189396,
+    "created_at": "2026-09-25T10:41:39.170865+00:00",
+    "subs": {},
+    "trial_used": true,
+    "operations": [],
+    "themes": [
+      "violet"
+    ],
+    "theme": "violet",
+    "sub_token": "Fjr3ALNTbo_46gAQ",
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_paid": false,
+    "notes": "",
+    "balance": 0,
+    "discount": 0,
+    "last_reminder": {},
+    "bonus_last_date": "",
+    "notify": true,
+    "purchases_count": 0,
+    "username": "",
+    "first_name": "",
+    "advent_claimed": []
+  },
+  "6100622005": {
+    "id": 6100622005,
+    "username": "sss_319",
+    "first_name": "Kotov",
+    "created_at": "2026-09-25T11:32:10.474394+00:00",
+    "subs": {
+      "supra": {
+        "started_at": "2026-09-25T11:32:17.567744+00:00",
+        "expires_at": null,
+        "filename": "servers/user_6c59995ef839264e.json",
+        "raw_link": "https://raw.githubusercontent.com/bdtvyz76b6-blip/ixxybotnow/main/servers/user_6c59995ef839264e.json"
+      }
+    },
+    "trial_used": true,
+    "coins": 10,
+    "last_bonus": 0,
+    "last_game": 0,
+    "balance": 1,
+    "pass_until": null,
+    "last_pass_bonus": 0,
+    "inventory": [],
+    "theme": "violet",
+    "streak": 1,
+    "last_streak_date": "2026-11-17",
+    "last_fortune": 1794892456.9814522,
+    "operations": [
+      {
+        "amount": 1200000000,
+        "kind": "admin",
+        "note": "Корректировка",
+        "at": "2026-11-25T10:33:12.895018+00:00"
+      },
+      {
+        "amount": 50,
+        "kind": "bonus",
+        "note": "Бонус дня",
+        "at": "2026-11-25T10:34:14.790128+00:00"
+      },
+      {
+        "amount": -1200000000,
+        "kind": "admin",
+        "note": "Корректировка",
+        "at": "2026-11-25T10:39:31.447264+00:00"
+      },
+      {
+        "amount": 100,
+        "kind": "admin",
+        "note": "Корректировка",
+        "at": "2026-11-25T10:39:44.409081+00:00"
+      },
+      {
+        "amount": -149,
+        "kind": "admin",
+        "note": "Корректировка",
+        "at": "2026-11-25T10:40:08.395143+00:00"
+      }
+    ],
+    "sub_token": "6vVDh09Pk1CFwVLD",
+    "notify": true,
+    "bonus_last_date": "2026-11-25",
+    "themes": [
+      "violet"
+    ],
+    "last_reminder": {
+      "thanks": "2026-11-26T20:11:33.581349+00:00"
+    },
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_paid": false,
+    "notes": "",
+    "discount": 0,
+    "purchases_count": 0,
+    "advent_claimed": []
+  },
+  "1773877585": {
+    "id": 1773877585,
+    "username": "pirsico",
+    "first_name": ".",
+    "created_at": "2026-09-25T16:14:40.144870+00:00",
+    "subs": {
+      "supra": {
+        "started_at": "2026-09-25T16:21:48.321102+00:00",
+        "expires_at": "2026-12-27T16:21:48.321102+00:00",
+        "filename": "servers/user_7099c00c0403171e.json",
+        "raw_link": "https://raw.githubusercontent.com/bdtvyz76b6-blip/ixxybotnow/main/servers/user_7099c00c0403171e.json"
+      }
+    },
+    "trial_used": true,
+    "balance": 0,
+    "discount": 0,
+    "last_reminder": {
+      "thanks": "2026-11-26T20:11:33.581349+00:00"
+    },
+    "last_fortune": 0,
+    "pass_until": null,
+    "theme": "violet",
+    "last_balance_shown": 0,
+    "ref_paid": false,
+    "operations": [],
+    "bonus_last_date": "",
+    "notify_expiry": true,
+    "notify_promo": true,
+    "phone": "",
+    "purchases_count": 0,
+    "themes": [
+      "violet"
+    ],
+    "sub_token": "M_TsF7_ej9bIsXvP",
+    "ref_by": null,
+    "ref_count": 0,
+    "notes": "",
+    "notify": true,
+    "advent_claimed": []
+  },
+  "1074390971": {
+    "id": 1074390971,
+    "created_at": "2026-09-26T22:01:49.333745+00:00",
+    "subs": {
+      "supra": {
+        "started_at": "2026-10-20T07:41:26.333394+00:00",
+        "expires_at": "2027-01-18T07:41:26.333394+00:00"
+      }
+    },
+    "trial_used": true,
+    "operations": [],
+    "themes": [
+      "violet"
+    ],
+    "theme": "violet",
+    "sub_token": "e6AiQuUCutq08lYs",
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_paid": false,
+    "notes": "",
+    "balance": 0,
+    "discount": 0,
+    "last_reminder": {},
+    "bonus_last_date": "",
+    "notify": true,
+    "purchases_count": 0,
+    "username": "",
+    "first_name": "",
+    "advent_claimed": []
+  },
+  "7948161220": {
+    "id": 7948161220,
+    "username": "creed_tm2",
+    "first_name": "CREED",
+    "created_at": "2026-09-28T18:28:55.670406+00:00",
+    "subs": {},
+    "trial_used": true,
+    "operations": [],
+    "themes": [
+      "violet"
+    ],
+    "theme": "violet",
+    "sub_token": "c8v9fKtLLl-eE0Nw",
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_paid": false,
+    "notes": "",
+    "balance": 0,
+    "discount": 0,
+    "last_reminder": {},
+    "bonus_last_date": "",
+    "notify": true,
+    "purchases_count": 0,
+    "advent_claimed": []
+  },
+  "6900520193": {
+    "id": 6900520193,
+    "username": "",
+    "first_name": "Олеся",
+    "created_at": "2026-09-29T15:20:38.796054+00:00",
+    "subs": {
+      "supra": {
+        "started_at": "2026-09-29T15:20:48.765938+00:00",
+        "expires_at": null,
+        "filename": "servers/user_fb1a663f63e20f5e.json",
+        "raw_link": "https://raw.githubusercontent.com/bdtvyz76b6-blip/ixxybotnow/main/servers/user_fb1a663f63e20f5e.json"
+      }
+    },
+    "trial_used": true,
+    "balance": 0,
+    "discount": 0,
+    "last_reminder": {
+      "thanks": "2026-11-26T20:11:33.581349+00:00"
+    },
+    "last_fortune": 0,
+    "pass_until": null,
+    "theme": "violet",
+    "last_balance_shown": 0,
+    "ref_paid": false,
+    "operations": [],
+    "themes": [
+      "violet"
+    ],
+    "sub_token": "eID1NJnQ0m8v0ifs",
+    "ref_by": null,
+    "ref_count": 0,
+    "notes": "",
+    "bonus_last_date": "",
+    "notify": true,
+    "purchases_count": 0,
+    "advent_claimed": []
+  },
+  "1433850139": {
+    "id": 1433850139,
+    "username": "AleksAP90",
+    "first_name": "Александр",
+    "created_at": "2026-09-30T07:19:15.815062+00:00",
+    "subs": {
+      "supra": {
+        "started_at": "2026-09-30T07:19:22.452941+00:00",
+        "expires_at": "2027-10-01T07:19:22.452941+00:00",
+        "filename": "servers/user_c2c894a13764364a.json",
+        "raw_link": "https://raw.githubusercontent.com/bdtvyz76b6-blip/ixxybotnow/main/servers/user_c2c894a13764364a.json"
+      }
+    },
+    "trial_used": true,
+    "coins": 0,
+    "last_bonus": 0,
+    "last_game": 0,
+    "balance": 0,
+    "pass_until": null,
+    "last_pass_bonus": 0,
+    "inventory": [],
+    "theme": "violet",
+    "streak": 1,
+    "last_streak_date": "2026-11-16",
+    "last_fortune": 0,
+    "operations": [],
+    "themes": [
+      "violet"
+    ],
+    "last_reminder": {
+      "thanks": "2026-11-26T20:11:33.581349+00:00"
+    },
+    "sub_token": "L25ANpF_k-l3rGV_",
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_paid": false,
+    "notes": "",
+    "discount": 0,
+    "bonus_last_date": "",
+    "notify": true,
+    "purchases_count": 0,
+    "advent_claimed": []
+  },
+  "5787533902": {
+    "id": 5787533902,
+    "username": "mogmil",
+    "first_name": "￴￴милка",
+    "created_at": "2026-09-30T14:27:39.969693+00:00",
+    "subs": {},
+    "trial_used": false,
+    "coins": 0,
+    "last_bonus": 0,
+    "last_game": 0,
+    "balance": 0,
+    "pass_until": null,
+    "last_pass_bonus": 0,
+    "inventory": [],
+    "theme": "violet",
+    "streak": 1,
+    "last_streak_date": "2026-11-15",
+    "last_fortune": 0,
+    "operations": [],
+    "themes": [
+      "violet"
+    ],
+    "last_reminder": {
+      "nudge": "2026-12-02T20:12:25.880332+00:00"
+    },
+    "sub_token": "w_z9S5-2zlGlVC42",
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_paid": false,
+    "notes": "",
+    "discount": 0,
+    "bonus_last_date": "",
+    "notify": true,
+    "purchases_count": 0,
+    "advent_claimed": []
+  },
+  "5880870738": {
+    "id": 5880870738,
+    "username": "wil3r_88",
+    "first_name": "wal3r",
+    "created_at": "2026-10-01T12:13:13.291895+00:00",
+    "subs": {},
+    "trial_used": true,
+    "operations": [],
+    "themes": [
+      "violet"
+    ],
+    "theme": "violet",
+    "sub_token": "Ai3qQ3blxHUcMFk0",
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_paid": false,
+    "notes": "",
+    "balance": 0,
+    "discount": 0,
+    "last_reminder": {},
+    "bonus_last_date": "",
+    "notify": true,
+    "purchases_count": 0,
+    "advent_claimed": []
+  },
+  "8378800425": {
+    "id": 8378800425,
+    "username": "pizdabolchikking",
+    "first_name": "Киба",
+    "created_at": "2026-10-03T14:49:53.975570+00:00",
+    "subs": {},
+    "trial_used": true,
+    "operations": [],
+    "themes": [
+      "violet"
+    ],
+    "theme": "violet",
+    "sub_token": "OE4dXEFaOxj7HOaJ",
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_paid": false,
+    "notes": "",
+    "balance": 0,
+    "discount": 0,
+    "last_reminder": {},
+    "bonus_last_date": "",
+    "notify": true,
+    "purchases_count": 0,
+    "advent_claimed": []
+  },
+  "8586167429": {
+    "id": 8586167429,
+    "username": "funpay_bankir",
+    "first_name": "ꜰᴜɴᴘᴀʏ • garant",
+    "created_at": "2026-10-03T15:59:07.781618+00:00",
+    "subs": {},
+    "trial_used": true,
+    "operations": [],
+    "themes": [
+      "violet"
+    ],
+    "theme": "violet",
+    "sub_token": "5CHmBG8wsLZta-ir",
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_paid": false,
+    "notes": "",
+    "balance": 0,
+    "discount": 0,
+    "last_reminder": {},
+    "bonus_last_date": "",
+    "notify": true,
+    "purchases_count": 0,
+    "advent_claimed": []
+  },
+  "6340890180": {
+    "id": 6340890180,
+    "created_at": "2026-10-04T13:40:47.482460+00:00",
+    "subs": {},
+    "trial_used": true,
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_earned": 0,
+    "username": "tg_katyusha0",
+    "first_name": "катя",
+    "operations": [],
+    "themes": [
+      "violet"
+    ],
+    "theme": "violet",
+    "sub_token": "Ye2TvaqrhZfFy7BK",
+    "ref_paid": false,
+    "notes": "",
+    "balance": 0,
+    "discount": 0,
+    "last_reminder": {},
+    "bonus_last_date": "",
+    "notify": true,
+    "purchases_count": 0,
+    "advent_claimed": []
+  },
+  "8950023034": {
+    "id": 8950023034,
+    "created_at": "2026-10-05T09:16:15.618141+00:00",
+    "subs": {},
+    "trial_used": true,
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_earned": 0,
+    "username": "Golchikova1",
+    "first_name": "София",
+    "operations": [],
+    "themes": [
+      "violet"
+    ],
+    "theme": "violet",
+    "sub_token": "W451XSET36NBHZ8U",
+    "ref_paid": false,
+    "notes": "",
+    "balance": 0,
+    "discount": 0,
+    "last_reminder": {},
+    "bonus_last_date": "",
+    "notify": true,
+    "purchases_count": 0,
+    "advent_claimed": []
+  },
+  "7664400923": {
+    "id": 7664400923,
+    "created_at": "2026-10-07T05:46:49.496985+00:00",
+    "subs": {},
+    "trial_used": true,
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_earned": 0,
+    "notes": "",
+    "username": "Katyanka_67",
+    "first_name": "🐾🐾",
+    "operations": [],
+    "themes": [
+      "violet"
+    ],
+    "theme": "violet",
+    "sub_token": "2gHq_TCubmTe2Lqk",
+    "ref_paid": false,
+    "balance": 0,
+    "discount": 0,
+    "last_reminder": {},
+    "bonus_last_date": "",
+    "notify": true,
+    "purchases_count": 0,
+    "advent_claimed": []
+  },
+  "6459284051": {
+    "id": 6459284051,
+    "created_at": "2026-10-11T18:40:08.344291+00:00",
+    "subs": {},
+    "trial_used": true,
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_earned": 0,
+    "notes": "",
+    "username": "filowwq",
+    "first_name": "​⚚",
+    "operations": [],
+    "themes": [
+      "violet"
+    ],
+    "theme": "violet",
+    "sub_token": "P81-6HmkBO3SuvjW",
+    "ref_paid": false,
+    "balance": 0,
+    "discount": 0,
+    "last_reminder": {},
+    "bonus_last_date": "",
+    "notify": true,
+    "purchases_count": 0,
+    "advent_claimed": []
+  },
+  "6698541090": {
+    "id": 6698541090,
+    "created_at": "2026-10-12T17:32:38.523472+00:00",
+    "subs": {
+      "supra": {
+        "started_at": "2026-12-02T19:46:44.326332+00:00",
+        "expires_at": "2026-12-09T19:46:44.326315+00:00"
+      }
+    },
+    "trial_used": true,
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_earned": 0,
+    "notes": "",
+    "username": "Panokina2004",
+    "first_name": "Юлёк😉",
+    "operations": [],
+    "themes": [
+      "violet"
+    ],
+    "theme": "violet",
+    "purchases_count": 1,
+    "sub_token": "gTEbq7_dl3tOup6H",
+    "ref_paid": false,
+    "balance": 0,
+    "discount": 0,
+    "last_reminder": {},
+    "bonus_last_date": "",
+    "notify": true,
+    "advent_claimed": []
+  },
+  "1075107638": {
+    "id": 1075107638,
+    "created_at": "2026-10-17T10:34:03.242019+00:00",
+    "subs": {},
+    "trial_used": true,
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_earned": 0,
+    "notes": "",
+    "username": "Maskow_Maskva",
+    "first_name": "天と地では、私だけが価値があります",
+    "operations": [],
+    "themes": [
+      "violet"
+    ],
+    "theme": "violet",
+    "sub_token": "s_a7u87QDwiQu4Sg",
+    "ref_paid": false,
+    "balance": 0,
+    "discount": 0,
+    "last_reminder": {},
+    "bonus_last_date": "",
+    "notify": true,
+    "purchases_count": 0,
+    "advent_claimed": []
+  },
+  "8278839053": {
+    "id": 8278839053,
+    "created_at": "2026-10-18T09:27:39.636272+00:00",
+    "subs": {},
+    "trial_used": true,
+    "username": "Kirijj_sidorov_5463",
+    "first_name": "💯🥳💯",
+    "operations": [],
+    "themes": [
+      "violet"
+    ],
+    "theme": "violet",
+    "sub_token": "Gg4Bm4uu9Uc7Dkhc",
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_paid": false,
+    "notes": "",
+    "balance": 0,
+    "discount": 0,
+    "last_reminder": {},
+    "bonus_last_date": "",
+    "notify": true,
+    "purchases_count": 0,
+    "advent_claimed": []
+  },
+  "7543995908": {
+    "id": 7543995908,
+    "created_at": "2026-10-26T12:49:30.800075+00:00",
+    "subs": {},
+    "trial_used": false,
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_earned": 0,
+    "notes": "",
+    "username": "Chibik_Xz",
+    "first_name": "хз",
+    "operations": [],
+    "themes": [
+      "violet"
+    ],
+    "theme": "violet",
+    "last_reminder": {
+      "nudge": "2026-12-02T20:12:25.880332+00:00"
+    },
+    "sub_token": "7sYAhUoG4CSc7Sqb",
+    "ref_paid": false,
+    "balance": 0,
+    "discount": 0,
+    "bonus_last_date": "",
+    "notify": true,
+    "purchases_count": 0,
+    "advent_claimed": []
+  },
+  "5760716779": {
+    "id": 5760716779,
+    "created_at": "2026-11-02T07:04:45.384984+00:00",
+    "subs": {
+      "supra": {
+        "started_at": "2026-11-02T07:04:53.143086+00:00",
+        "expires_at": "2026-11-03T07:04:53.143086+00:00"
+      }
+    },
+    "trial_used": true,
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_earned": 0,
+    "notes": "",
+    "coins": 100,
+    "last_bonus": 0,
+    "last_game": 0,
+    "balance": 100,
+    "pass_until": null,
+    "last_pass_bonus": 0,
+    "inventory": [],
+    "username": "paaarlament",
+    "first_name": "SP Expedition",
+    "operations": [],
+    "themes": [
+      "violet"
+    ],
+    "theme": "violet",
+    "sub_token": "eXm2AhjrnCd6JpHy",
+    "ref_paid": false,
+    "discount": 0,
+    "last_reminder": {},
+    "bonus_last_date": "",
+    "notify": true,
+    "purchases_count": 0,
+    "advent_claimed": []
+  },
+  "6788140874": {
+    "id": 6788140874,
+    "created_at": "2026-11-02T07:50:40.578178+00:00",
+    "subs": {
+      "supra": {
+        "started_at": "2026-11-02T07:50:58.019662+00:00",
+        "expires_at": "2026-11-03T07:50:58.019662+00:00"
+      }
+    },
+    "trial_used": true,
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_earned": 0,
+    "notes": "",
+    "coins": 100,
+    "last_bonus": 0,
+    "last_game": 0,
+    "balance": 0,
+    "pass_until": null,
+    "last_pass_bonus": 0,
+    "inventory": [],
+    "username": "",
+    "first_name": "Секретный дольаеб",
+    "operations": [],
+    "themes": [
+      "violet"
+    ],
+    "theme": "violet",
+    "sub_token": "6pVEpR_2YTiWu8fx",
+    "ref_paid": false,
+    "discount": 0,
+    "last_reminder": {},
+    "bonus_last_date": "",
+    "notify": true,
+    "purchases_count": 0,
+    "advent_claimed": []
+  },
+  "8726149391": {
+    "id": 8726149391,
+    "created_at": "2026-11-02T07:51:21.269250+00:00",
+    "subs": {
+      "supra": {
+        "started_at": "2026-11-02T08:51:17.699678+00:00",
+        "expires_at": "2026-11-17T16:34:36.533375+00:00"
+      },
+      "mobile": {
+        "started_at": "2026-11-08T12:14:58.670144+00:00",
+        "expires_at": "2026-11-15T12:14:58.670144+00:00"
+      }
+    },
+    "trial_used": true,
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_earned": 0,
+    "notes": "",
+    "coins": 100,
+    "last_bonus": 0,
+    "last_game": 0,
+    "balance": 9,
+    "pass_until": null,
+    "last_pass_bonus": 0,
+    "inventory": [],
+    "username": "O_O_ki",
+    "first_name": "Kostik",
+    "operations": [],
+    "themes": [
+      "violet"
+    ],
+    "theme": "violet",
+    "sub_token": "Ogc-EGbcN4h4gH22",
+    "notify": true,
+    "discount": 25,
+    "bonus_last_date": "2026-11-28",
+    "ref_paid": false,
+    "last_reminder": {},
+    "purchases_count": 0,
+    "advent_claimed": []
+  },
+  "8139061923": {
+    "id": 8139061923,
+    "created_at": "2026-11-02T08:51:06.775552+00:00",
+    "subs": {},
+    "trial_used": false,
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_earned": 0,
+    "notes": "",
+    "coins": 100,
+    "last_bonus": 0,
+    "last_game": 0,
+    "balance": 100,
+    "pass_until": null,
+    "last_pass_bonus": 0,
+    "inventory": [],
+    "username": "niaz1235_tg",
+    "first_name": "Нияз",
+    "operations": [],
+    "themes": [
+      "violet"
+    ],
+    "theme": "violet",
+    "last_reminder": {
+      "nudge": "2026-12-02T20:12:25.880332+00:00"
+    },
+    "sub_token": "H8EYSYPkbceD_44o",
+    "ref_paid": false,
+    "discount": 0,
+    "bonus_last_date": "",
+    "notify": true,
+    "purchases_count": 0,
+    "advent_claimed": []
+  },
+  "7759999845": {
+    "id": 7759999845,
+    "created_at": "2026-11-02T09:53:06.048150+00:00",
+    "subs": {},
+    "trial_used": false,
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_earned": 0,
+    "notes": "",
+    "coins": 100,
+    "last_bonus": 0,
+    "last_game": 0,
+    "balance": 0,
+    "pass_until": null,
+    "last_pass_bonus": 0,
+    "inventory": [],
+    "username": "frisk_un",
+    "first_name": "Фриск♥️",
+    "operations": [],
+    "themes": [
+      "violet"
+    ],
+    "theme": "violet",
+    "sub_token": "zVLc7LK9MXnJ0Yvt",
+    "ref_paid": false,
+    "discount": 0,
+    "last_reminder": {},
+    "bonus_last_date": "",
+    "notify": true,
+    "purchases_count": 0,
+    "advent_claimed": []
+  },
+  "8203494891": {
+    "id": 8203494891,
+    "created_at": "2026-11-02T14:46:38.789899+00:00",
+    "subs": {},
+    "trial_used": false,
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_earned": 0,
+    "notes": "",
+    "coins": 100,
+    "last_bonus": 0,
+    "last_game": 0,
+    "balance": 150,
+    "pass_until": null,
+    "last_pass_bonus": 0,
+    "inventory": [],
+    "username": "Almaz1235",
+    "first_name": "￴",
+    "operations": [],
+    "themes": [
+      "violet"
+    ],
+    "theme": "violet",
+    "last_reminder": {
+      "nudge": "2026-12-02T20:12:25.880332+00:00"
+    },
+    "sub_token": "RlffSRU19sdYR-b-",
+    "ref_paid": false,
+    "discount": 0,
+    "bonus_last_date": "",
+    "notify": true,
+    "purchases_count": 0,
+    "advent_claimed": []
+  },
+  "6595576842": {
+    "id": 6595576842,
+    "created_at": "2026-11-02T19:40:10.807590+00:00",
+    "subs": {
+      "supra": {
+        "started_at": "2026-11-02T19:40:35.645264+00:00",
+        "expires_at": "2026-11-03T19:40:35.645264+00:00"
+      }
+    },
+    "trial_used": true,
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_earned": 0,
+    "notes": "",
+    "coins": 100,
+    "last_bonus": 0,
+    "last_game": 0,
+    "balance": 100,
+    "pass_until": null,
+    "last_pass_bonus": 0,
+    "inventory": [],
+    "username": "sssssz79",
+    "first_name": "Facker NN",
+    "operations": [],
+    "themes": [
+      "violet"
+    ],
+    "theme": "violet",
+    "sub_token": "ptK0pO5HhOwc-CdE",
+    "ref_paid": false,
+    "discount": 0,
+    "last_reminder": {},
+    "bonus_last_date": "",
+    "notify": true,
+    "purchases_count": 0,
+    "advent_claimed": []
+  },
+  "6237770041": {
+    "id": 6237770041,
+    "created_at": "2026-11-03T14:08:54.099254+00:00",
+    "subs": {
+      "supra": {
+        "started_at": "2026-11-03T17:24:40.460414+00:00",
+        "expires_at": "2026-11-05T17:24:40.460414+00:00"
+      },
+      "basic": {
+        "started_at": "2026-11-04T13:44:34.927194+00:00",
+        "expires_at": "2026-11-11T13:44:34.927194+00:00"
+      }
+    },
+    "trial_used": true,
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_earned": 0,
+    "notes": "",
+    "coins": 100,
+    "last_bonus": 0,
+    "last_game": 1793799869.4865587,
+    "balance": 20,
+    "pass_until": null,
+    "last_pass_bonus": 0,
+    "inventory": [],
+    "username": "Wizzelly",
+    "first_name": "кразаучик",
+    "operations": [],
+    "themes": [
+      "violet"
+    ],
+    "theme": "violet",
+    "sub_token": "Ww8gTuCDTLo29ufJ",
+    "ref_paid": false,
+    "discount": 0,
+    "last_reminder": {},
+    "bonus_last_date": "",
+    "notify": true,
+    "purchases_count": 0,
+    "advent_claimed": []
+  },
+  "7659840169": {
+    "id": 7659840169,
+    "created_at": "2026-11-04T17:37:39.396120+00:00",
+    "subs": {
+      "supra": {
+        "started_at": "2026-11-04T17:37:47.875223+00:00",
+        "expires_at": "2026-11-05T17:37:47.875223+00:00"
+      }
+    },
+    "trial_used": true,
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_earned": 0,
+    "notes": "",
+    "coins": 100,
+    "last_bonus": 0,
+    "last_game": 0,
+    "balance": 0,
+    "pass_until": null,
+    "last_pass_bonus": 0,
+    "inventory": [],
+    "username": "Panther_K8_V5",
+    "first_name": "⚡♒パンサー ♒⚡ #17",
+    "operations": [],
+    "themes": [
+      "violet"
+    ],
+    "theme": "violet",
+    "sub_token": "LGbvzRcx3DOon5aG",
+    "ref_paid": false,
+    "discount": 0,
+    "last_reminder": {},
+    "bonus_last_date": "",
+    "notify": true,
+    "purchases_count": 0,
+    "advent_claimed": []
+  },
+  "8713120076": {
+    "id": 8713120076,
+    "created_at": "2026-11-12T04:19:05.491360+00:00",
+    "subs": {},
+    "trial_used": false,
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_earned": 0,
+    "notes": "",
+    "coins": 100,
+    "last_bonus": 0,
+    "last_game": 0,
+    "balance": 0,
+    "pass_until": null,
+    "last_pass_bonus": 0,
+    "inventory": [],
+    "theme": "violet",
+    "streak": 1,
+    "last_streak_date": "2026-11-12",
+    "last_fortune": 0,
+    "username": "itlorence",
+    "first_name": "lorence",
+    "operations": [],
+    "themes": [
+      "violet"
+    ],
+    "sub_token": "pu89S13CaT8wbn9z",
+    "ref_paid": false,
+    "discount": 0,
+    "last_reminder": {},
+    "bonus_last_date": "",
+    "notify": true,
+    "purchases_count": 0,
+    "advent_claimed": []
+  },
+  "8877056113": {
+    "id": 8877056113,
+    "created_at": "2026-11-16T11:50:09.736992+00:00",
+    "subs": {},
+    "trial_used": false,
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_earned": 0,
+    "notes": "",
+    "coins": 100,
+    "last_bonus": 0,
+    "last_game": 0,
+    "balance": 0,
+    "pass_until": null,
+    "last_pass_bonus": 0,
+    "inventory": [],
+    "theme": "violet",
+    "streak": 1,
+    "last_streak_date": "2026-11-16",
+    "last_fortune": 0,
+    "username": "",
+    "first_name": "Александр ООО РТК",
+    "operations": [],
+    "themes": [
+      "violet"
+    ],
+    "last_reminder": {
+      "nudge": "2026-12-02T20:12:25.880332+00:00"
+    },
+    "sub_token": "rOVeWddZzXnWFFh7",
+    "ref_paid": false,
+    "discount": 0,
+    "bonus_last_date": "",
+    "notify": true,
+    "purchases_count": 0,
+    "advent_claimed": []
+  },
+  "5190177249": {
+    "id": 5190177249,
+    "created_at": "2026-11-17T13:38:45.872610+00:00",
+    "subs": {},
+    "trial_used": false,
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_earned": 0,
+    "notes": "",
+    "coins": 100,
+    "last_bonus": 0,
+    "last_game": 0,
+    "balance": 0,
+    "pass_until": null,
+    "last_pass_bonus": 0,
+    "inventory": [],
+    "theme": "violet",
+    "streak": 1,
+    "last_streak_date": "2026-11-17",
+    "last_fortune": 0,
+    "username": "yeeEB0k",
+    "first_name": "cyчий потрох",
+    "operations": [],
+    "themes": [
+      "violet"
+    ],
+    "last_reminder": {
+      "nudge": "2026-12-02T20:12:25.880332+00:00"
+    },
+    "sub_token": "kGdT-5fnvAckGkIn",
+    "ref_paid": false,
+    "discount": 0,
+    "bonus_last_date": "",
+    "notify": true,
+    "purchases_count": 0,
+    "advent_claimed": []
+  },
+  "7750476096": {
+    "id": 7750476096,
+    "created_at": "2026-11-18T16:43:42.072672+00:00",
+    "subs": {},
+    "trial_used": false,
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_earned": 0,
+    "notes": "",
+    "coins": 100,
+    "last_bonus": 0,
+    "last_game": 0,
+    "balance": 0,
+    "pass_until": null,
+    "last_pass_bonus": 0,
+    "inventory": [],
+    "theme": "violet",
+    "streak": 1,
+    "last_streak_date": "2026-11-18",
+    "last_fortune": 1795020280.7819746,
+    "username": "llnsgi",
+    "first_name": "ᴄᴜᴛᴏʀɴɢ",
+    "discount": 10,
+    "operations": [],
+    "themes": [
+      "violet"
+    ],
+    "sub_token": "9PN6XrhutibVz_jP",
+    "notify": true,
+    "last_reminder": {
+      "nudge": "2026-12-02T20:12:25.880332+00:00"
+    },
+    "ref_paid": false,
+    "bonus_last_date": "",
+    "purchases_count": 0,
+    "advent_claimed": []
+  },
+  "8457752857": {
+    "id": 8457752857,
+    "created_at": "2026-11-18T16:43:57.520420+00:00",
+    "subs": {
+      "basic": {
+        "started_at": "2026-11-18T16:48:21.998181+00:00",
+        "expires_at": "2026-12-18T16:48:21.998181+00:00"
+      }
+    },
+    "trial_used": false,
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_earned": 0,
+    "notes": "",
+    "coins": 100,
+    "last_bonus": 0,
+    "last_game": 0,
+    "balance": 4,
+    "pass_until": null,
+    "last_pass_bonus": 0,
+    "inventory": [],
+    "theme": "violet",
+    "streak": 1,
+    "last_streak_date": "2026-11-18",
+    "last_fortune": 0,
+    "username": "Akaylu",
+    "first_name": "ᴀᴋᴀʏʟᴜ",
+    "operations": [],
+    "themes": [
+      "violet"
+    ],
+    "last_reminder": {
+      "thanks": "2026-11-26T20:11:33.581349+00:00"
+    },
+    "sub_token": "YCt8B3HwOHEcpiSM",
+    "notify": true,
+    "ref_paid": false,
+    "discount": 0,
+    "bonus_last_date": "",
+    "purchases_count": 0,
+    "advent_claimed": []
+  },
+  "6116670796": {
+    "id": 6116670796,
+    "created_at": "2026-11-20T17:41:09.164074+00:00",
+    "subs": {},
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_paid": false,
+    "notes": "",
+    "balance": 0,
+    "discount": 0,
+    "last_reminder": {
+      "nudge": "2026-12-02T20:12:25.880332+00:00"
+    },
+    "last_fortune": 0,
+    "pass_until": null,
+    "theme": "violet",
+    "last_balance_shown": 0,
+    "username": "tAQCFBZxaR",
+    "first_name": "Артём🍎",
+    "operations": [],
+    "themes": [
+      "violet"
+    ],
+    "sub_token": "PeJF0DYTBkBe3v86",
+    "bonus_last_date": "",
+    "notify": true,
+    "trial_used": false,
+    "purchases_count": 0,
+    "advent_claimed": []
+  },
+  "1045778728": {
+    "id": 1045778728,
+    "created_at": "2026-11-21T12:10:20.595517+00:00",
+    "subs": {},
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_paid": false,
+    "notes": "",
+    "balance": 0,
+    "discount": 0,
+    "last_reminder": {
+      "nudge": "2026-12-02T20:12:25.880332+00:00"
+    },
+    "last_fortune": 0,
+    "pass_until": null,
+    "theme": "violet",
+    "last_balance_shown": 0,
+    "username": "",
+    "first_name": "Зера",
+    "operations": [],
+    "themes": [
+      "violet"
+    ],
+    "sub_token": "z-TZJKYVfdIheIbe",
+    "bonus_last_date": "",
+    "notify": true,
+    "trial_used": false,
+    "purchases_count": 0,
+    "advent_claimed": []
+  },
+  "7220067617": {
+    "id": 7220067617,
+    "created_at": "2026-11-29T07:08:18.298005+00:00",
+    "subs": {
+      "supra": {
+        "started_at": "2026-11-29T07:08:26.290987+00:00",
+        "expires_at": "2026-12-01T07:08:26.290956+00:00"
+      }
+    },
+    "sub_token": "1eW5TydblfFAW_83",
+    "ref_by": null,
+    "ref_count": 1,
+    "ref_paid": false,
+    "notes": "",
+    "balance": 0,
+    "discount": 0,
+    "last_reminder": {},
+    "bonus_last_date": "",
+    "operations": [],
+    "notify": true,
+    "trial_used": true,
+    "purchases_count": 1,
+    "username": "F_mesle_to",
+    "first_name": "𝑨𝒉𝒎𝒂𝒅𝒇",
+    "themes": [
+      "violet"
+    ],
+    "theme": "violet",
+    "advent_claimed": []
+  },
+  "8230148397": {
+    "id": 8230148397,
+    "created_at": "2026-11-29T07:08:49.975591+00:00",
+    "subs": {},
+    "sub_token": "_9y11zmZfcPzcLBG",
+    "ref_by": 7220067617,
+    "ref_count": 0,
+    "ref_paid": false,
+    "notes": "",
+    "balance": 0,
+    "discount": 0,
+    "last_reminder": {},
+    "bonus_last_date": "",
+    "operations": [],
+    "notify": true,
+    "trial_used": false,
+    "purchases_count": 0,
+    "username": "",
+    "first_name": "AhmadF",
+    "themes": [
+      "violet"
+    ],
+    "theme": "violet",
+    "advent_claimed": []
+  },
+  "9178855260": {
+    "id": 9178855260,
+    "created_at": "2026-12-02T08:52:13.710316+00:00",
+    "subs": {
+      "supra": {
+        "started_at": "2026-12-02T08:52:30.024690+00:00",
+        "expires_at": "2027-01-03T08:52:30.024671+00:00"
+      }
+    },
+    "sub_token": "J4G0spWgeWoUlJjM",
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_paid": false,
+    "notes": "",
+    "balance": 0,
+    "discount": 0,
+    "last_reminder": {
+      "thanks": "2026-12-02T08:53:14.661666+00:00"
+    },
+    "bonus_last_date": "",
+    "operations": [],
+    "notify": true,
+    "trial_used": true,
+    "purchases_count": 2,
+    "username": "",
+    "first_name": "Дима",
+    "themes": [
+      "violet"
+    ],
+    "theme": "violet",
+    "advent_claimed": []
+  },
+  "1748914031": {
+    "id": 1748914031,
+    "created_at": "2026-12-02T13:12:19.114848+00:00",
+    "subs": {
+      "supra": {
+        "started_at": "2026-12-02T13:12:35.347211+00:00",
+        "expires_at": "2026-12-04T13:12:35.347198+00:00"
+      }
+    },
+    "sub_token": "Q7FT5WL7g_aT_OuW",
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_paid": false,
+    "notes": "",
+    "balance": 0,
+    "discount": 0,
+    "last_reminder": {
+      "exp:2026-12-04T13:12:35.347198+00:00:3d": true,
+      "exp:2026-12-04T13:12:35.347198+00:00:7d": true
+    },
+    "bonus_last_date": "",
+    "operations": [],
+    "notify": true,
+    "trial_used": true,
+    "purchases_count": 1,
+    "username": "alinor_xxx",
+    "first_name": "al1n41k",
+    "themes": [
+      "violet"
+    ],
+    "theme": "violet",
+    "advent_claimed": []
+  }
+}
