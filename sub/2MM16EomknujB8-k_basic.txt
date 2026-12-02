@@ -1,5 +1,5 @@
 #profile-title: base64:SVhYWSDCtyBCQVNJQw==
-#announce: base64:0LDQutGC0LjQstC90LAg0LTQviAzMCDQvNCw0LkgMjAyNywgMjM6Mzcg0JzQodCaLiDQn9GA0L7QtNC70LXQvdC40LUg4oCUINCyINCx0L7RgtC1
+#announce: base64:0LDQutGC0LjQstC90LAg0LTQviAwNSDQuNGO0L0gMjAyNywgMjM6Mzcg0JzQodCaLiDQn9GA0L7QtNC70LXQvdC40LUg4oCUINCyINCx0L7RgtC1
 #profile-update-interval: 6
 #happ-profile: {"backgroundColors":["#080510FF","#080510FF"],"buttonColor":"#B57BFFFF","buttonTextColor":"#080510FF","serverRowTitleTextColor":"#F5EEFFFF","serverRowSubTitleTextColor":"#B57BFFFF","subscriptionInfoBackgroundColor":"#080510FF","subscriptionInfoTextColor":"#F5EEFFFF","elipseColors":["#B57BFFFF","#B57BFF99","#B57BFF55"],"backgroundImageType":"dark","buttonImageType":"dark"}
 # серверы временно недоступны
